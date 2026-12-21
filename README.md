@@ -1,14 +1,17 @@
 # Agente Analista de Dados
 
+**▶ Demo ao vivo:** https://agente-analista-dados.onrender.com/
+(plano gratuito: o primeiro acesso pode demorar ~50s para acordar)
+
 Projeto de portfólio: um agente que recebe um CSV de lançamentos
 financeiros, responde perguntas sobre os dados **e mostra a consulta
 que usou para responder** — transparência em vez de chute.
 
-> **Estado atual:** Etapas 1–3 prontas. Análises fixas com pandas,
-> pergunta livre com LLM gerando SQL executado numa caixa trancada
-> somente-leitura, e interface web Flask. Sem chave de LLM, a pergunta
-> livre roda em **modo demonstração rotulado** (análises fixas, sem
-> fingir IA); com chave, a IA responde de verdade.
+> **Estado atual:** publicado no GitHub e no ar como site. Análises
+> fixas com pandas, pergunta livre com LLM gerando SQL executado numa
+> caixa trancada somente-leitura, e interface web Flask. Sem chave de
+> LLM, a pergunta livre roda em **modo demonstração rotulado**
+> (análises fixas, sem fingir IA); com chave, a IA responde de verdade.
 
 ## Como rodar
 

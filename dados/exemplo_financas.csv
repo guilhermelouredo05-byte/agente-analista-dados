@@ -1,0 +1,35 @@
+data,descricao,categoria,tipo,valor
+2026-08-03,Salário,Receita,receita,2100.00
+2026-08-05,Aluguel,Moradia,despesa,850.00
+2026-08-07,Mercado,Alimentação,despesa,320.45
+2026-08-10,Conta de luz,Moradia,despesa,142.30
+2026-08-12,Combustível,Transporte,despesa,180.00
+2026-08-15,Internet,Moradia,despesa,99.90
+2026-08-18,Lanche,Alimentação,despesa,45.50
+2026-08-22,Farmácia,Saúde,despesa,67.80
+2026-08-27,Assinatura streaming,Lazer,despesa,39.90
+2026-09-03,Salário,Receita,receita,2100.00
+2026-09-05,Aluguel,Moradia,despesa,850.00
+2026-09-08,Mercado,Alimentação,despesa,356.20
+2026-09-11,Conta de água,Moradia,despesa,88.40
+2026-09-14,Combustível,Transporte,despesa,200.00
+2026-09-15,Internet,Moradia,despesa,99.90
+2026-09-19,Restaurante,Lazer,despesa,120.00
+2026-09-23,Material de estudo,Educação,despesa,75.00
+2026-09-28,Academia,Saúde,despesa,89.90
+2026-10-03,Salário,Receita,receita,2100.00
+2026-10-05,Aluguel,Moradia,despesa,850.00
+2026-10-09,Mercado,Alimentação,despesa,298.75
+2026-10-12,Conta de luz,Moradia,despesa,158.60
+2026-10-15,Internet,Moradia,despesa,99.90
+2026-10-17,Manutenção moto,Transporte,despesa,240.00
+2026-10-21,Lanche,Alimentação,despesa,52.30
+2026-10-25,Cinema,Lazer,despesa,60.00
+2026-10-29,Farmácia,Saúde,despesa,43.20
+2026-11-03,Salário,Receita,receita,2250.00
+2026-11-05,Aluguel,Moradia,despesa,850.00
+2026-11-10,Mercado,Alimentação,despesa,341.90
+2026-11-14,Combustível,Transporte,despesa,190.00
+2026-11-15,Internet,Moradia,despesa,99.90
+2026-11-20,Presente,Lazer,despesa,150.00
+2026-11-26,Curso online,Educação,despesa,119.90

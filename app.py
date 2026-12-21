@@ -146,9 +146,21 @@ PAGINA = """<!doctype html>
           border:1px solid var(--borda); color:var(--suave); }
   .selo.llm { color:var(--ok); border-color:var(--ok); }
   .selo.demo { color:var(--aviso); border-color:var(--aviso); }
-  table { width:100%; border-collapse:collapse; font-size:.92rem; margin-bottom:14px; }
-  th, td { text-align:left; padding:7px 10px; border-bottom:1px solid var(--borda); }
+  .tabela-rolavel { overflow-x:auto; -webkit-overflow-scrolling:touch;
+                    margin-bottom:14px; }
+  table { width:100%; border-collapse:collapse; font-size:.92rem; }
+  th, td { text-align:left; padding:7px 10px; border-bottom:1px solid var(--borda);
+           white-space:nowrap; }
   th { color:var(--suave); font-weight:600; text-transform:capitalize; }
+  @media (max-width:560px) {
+    .wrap { padding:24px 14px 48px; }
+    header h1 { font-size:1.55rem; }
+    .cartao { padding:16px 14px; }
+    table { font-size:.84rem; }
+    th, td { padding:6px 7px; }
+    .barra-linha { grid-template-columns:78px 1fr 92px; gap:8px; font-size:.82rem; }
+    .selo { float:none; display:inline-block; margin-bottom:8px; }
+  }
   .barra-linha { display:grid; grid-template-columns:90px 1fr 110px; gap:10px;
                  align-items:center; margin:6px 0; font-size:.88rem; }
   .barra-trilho { background:#0b1220; border-radius:6px; height:16px; }
@@ -259,12 +271,14 @@ CARTAO = """{% macro cartao(r) %}
     <div style="height:10px"></div>
   {% endif %}
   {% if r.linhas %}
+  <div class="tabela-rolavel">
   <table>
     <tr>{% for c in r.colunas %}<th>{{ c }}</th>{% endfor %}</tr>
     {% for linha in r.linhas %}
     <tr>{% for celula in linha %}<td>{{ celula }}</td>{% endfor %}</tr>
     {% endfor %}
   </table>
+  </div>
   {% endif %}
   {% if r.codigo %}
   <details>
